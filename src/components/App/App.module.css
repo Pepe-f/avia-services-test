@@ -1,0 +1,40 @@
+.app {
+  min-height: 100vh;
+  background: var(--page-color);
+}
+
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar {
+  width: 360px;
+  flex-shrink: 0;
+  padding: 1.5rem 0;
+}
+
+@media (max-width: 900px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .main {
+    padding-bottom: 2rem;
+  }
+}
